@@ -1,0 +1,14 @@
+---
+title: "static_analysis"
+format: html
+---
+
+```{r}
+
+```
+
+
+```{r}
+library(readr)
+Static_cal_analysis <- read_csv("Static_cal_analysis.csv")
+```
